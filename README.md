@@ -1,7 +1,8 @@
 ### Olá, sou o Fabio 👋
 
-**Engenheiro de IA**, mestre em Engenharia pela UFU com pesquisa em Deep Reinforcement Learning aplicado à robótica.
-Construo sistemas de IA do modelo à produção: **LLMs e agentes**, **Deep Learning e visão computacional** e **deploy com Docker e Kubernetes**.
+**Engenheiro de IA** · Mestre pela UFU
+
+Engenheiro de Computação com mestrado em IA. Gosto de transformar modelos em coisas que funcionam, de agentes com LLM a robôs que aprendem por reforço.
 
 #### Destaques
 
